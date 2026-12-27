@@ -20,67 +20,38 @@ flowchart LR
     E -. next idea .-> A
 ```
 
-<table>
-<tr>
-<td width="50%" valign="top">🎓 <b>Explorer</b><br/>Diving into Computer Science and Technology.</td>
-<td width="50%" valign="top">💻 <b>Builder</b><br/>Into Software Development and new tech.</td>
-</tr>
-<tr>
-<td valign="top">🧠 <b>Problem Solver</b><br/>Training with Data Structures & Algorithms.</td>
-<td valign="top">🎯 <b>Always Levelling Up</b><br/>Learning, improving and growing every day.</td>
-</tr>
-</table>
+<div align="center"><img src="assets/about.svg" width="100%" alt="Explorer of computer science, builder of software, problem solver practising DSA, always learning" /></div>
 
 > *"Great things are built one line of code at a time."*
 
-## 🚀 `ls ~/projects`
+## 🚀 My Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎥 VibeCheck
-A communication-practice app. Record a talk or interview answer and get feedback on confidence, eye contact, pace and filler words.
-
-**Stack:** `Python` `FastAPI` `React` `Vite` `JavaScript` `CSS`
-
-[**→ View code**](https://github.com/vaibhavsoni312/vibecheck)
-
-</td>
-<td width="50%" valign="top">
-
-### 🩹 PatchPilot
-A FastAPI backend that connects to the GitHub API to work with public repositories and their files.
-
-**Stack:** `Python` `FastAPI` `Pydantic` `GitHub API`
-
-[**→ View code**](https://github.com/vaibhavsoni312/Pacth-Pilot)
-
-</td>
-</tr>
-</table>
+<div align="center">
+<a href="https://github.com/vaibhavsoni312/vibecheck"><img src="assets/vibecheck.svg" width="49%" alt="VibeCheck: communication practice with feedback. Python, FastAPI, React, Vite" /></a>
+<a href="https://github.com/vaibhavsoni312/Pacth-Pilot"><img src="assets/patchpilot.svg" width="49%" alt="PatchPilot: FastAPI backend using the GitHub API. Python, FastAPI, Pydantic" /></a>
+</div>
 
 ## 🛠️ `./tech_stack`
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=cpp,python,java,kotlin,c,html,css,js,git,github,vscode&theme=dark" alt="Tech stack" />
-</div>
+<div align="center"><img src="assets/stack.svg" width="100%" alt="C, C++, Python, Java, Kotlin, JavaScript, HTML, CSS, React, FastAPI, Git, GitHub, VS Code" /></div>
 
 ## 📊 `git stats`
 
 <div align="center">
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=vaibhavsoni312&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vaibhavsoni312&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhavsoni312&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+<img src="https://streak-stats.demolab.com?user=vaibhavsoni312&theme=tokyonight&hide_border=true" width="60%" alt="GitHub streak" />
 </div>
 
-## 🌐 `ping vaibhav`
+<details>
+<summary><b>🔍 Click to expand: stats and top languages</b></summary>
+<br/>
+<div align="center">
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=vaibhavsoni312&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vaibhavsoni312&layout=donut-vertical&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
+</details>
 
 <div align="center">
-
-<a href="https://github.com/vaibhavsoni312"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://leetcode.com/u/vaibhavsoni312/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-
-**Keep Learning. Keep Building. Keep Growing.** ⚡
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,100:00F7FF&height=100&section=footer" width="100%" alt="" />
 
