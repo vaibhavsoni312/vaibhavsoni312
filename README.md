@@ -6,19 +6,30 @@
 
 </div>
 
-## 🧬 `whoami`
+## ⚡ Developer Mode: ON
 
-```yaml
-# vaibhav@dev:~$ cat about_me.yml
-name: Vaibhav Soni
-role: Aspiring Developer | Problem Solver | Tech Enthusiast
-current_quest: Exploring Computer Science and Technology
-interests: [Software Development, Problem Solving]
-training_arc: Data Structures & Algorithms
-side_quests: Exploring new tech and building projects
-mission: Learn, improve and grow as a developer
-status: 🟢 vibing and shipping
+<div align="center">
+
+**I turn curiosity into code, and bugs into lessons.** 🐛 ➜ 🦋
+
+</div>
+
+```mermaid
+flowchart LR
+    A([💡 Idea]) --> B([⌨️ Code]) --> C([🐛 Break]) --> D([🧠 Learn]) --> E([🚀 Ship])
+    E -. next idea .-> A
 ```
+
+<table>
+<tr>
+<td width="50%" valign="top">🎓 <b>Explorer</b><br/>Diving into Computer Science and Technology.</td>
+<td width="50%" valign="top">💻 <b>Builder</b><br/>Into Software Development and new tech.</td>
+</tr>
+<tr>
+<td valign="top">🧠 <b>Problem Solver</b><br/>Training with Data Structures & Algorithms.</td>
+<td valign="top">🎯 <b>Always Levelling Up</b><br/>Learning, improving and growing every day.</td>
+</tr>
+</table>
 
 > *"Great things are built one line of code at a time."*
 
@@ -26,34 +37,24 @@ status: 🟢 vibing and shipping
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🛰️ Project One
-What it does, in one or two lines.
+### 🎥 VibeCheck
+A communication-practice app. Record a talk or interview answer and get feedback on confidence, eye contact, pace and filler words.
 
-**Stack:** `tech` `tech`
+**Stack:** `Python` `FastAPI` `React` `Vite` `JavaScript` `CSS`
 
-[**→ View code**](https://github.com/vaibhavsoni312/REPO_NAME)
-
-</td>
-<td width="33%" valign="top">
-
-### 🧩 Project Two
-What it does, in one or two lines.
-
-**Stack:** `tech` `tech`
-
-[**→ View code**](https://github.com/vaibhavsoni312/REPO_NAME)
+[**→ View code**](https://github.com/vaibhavsoni312/vibecheck)
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🔮 Project Three
-What it does, in one or two lines.
+### 🩹 PatchPilot
+A FastAPI backend that connects to the GitHub API to work with public repositories and their files.
 
-**Stack:** `tech` `tech`
+**Stack:** `Python` `FastAPI` `Pydantic` `GitHub API`
 
-[**→ View code**](https://github.com/vaibhavsoni312/REPO_NAME)
+[**→ View code**](https://github.com/vaibhavsoni312/Pacth-Pilot)
 
 </td>
 </tr>
