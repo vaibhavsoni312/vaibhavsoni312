@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320">
+<style>.f{animation:f 5s ease-in-out infinite}@keyframes f{50%{transform:translateY(-6px)}}.p{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.3}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+<filter id="b" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="28"/></filter></defs><clipPath id="c1010"><rect x="10" y="10" width="400" height="135" rx="18"/></clipPath>
+<g class="f" style="animation-delay:0.0s"><g clip-path="url(#c1010)"><rect x="10" y="10" width="400" height="135" fill="#0d1117"/>
+<circle class="p" cx="370" cy="30" r="60" fill="#00F7FF" filter="url(#b)"/><circle cx="40" cy="145" r="60" fill="#7B2FF7" opacity=".7" filter="url(#b)"/></g>
+<rect x="10" y="10" width="400" height="135" rx="18" fill="url(#g)" stroke="#fff" stroke-opacity=".25"/>
+<text x="34" y="58" font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size="22" font-weight="700" fill="#fff">🎓 Explorer</text><text x='34' y='98' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='15' fill='#c9d1d9'>Unlocking Computer Science</text><text x='34' y='121' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='15' fill='#c9d1d9'>one concept at a time.</text></g><clipPath id="c43010"><rect x="430" y="10" width="400" height="135" rx="18"/></clipPath>
+<g class="f" style="animation-delay:0.6s"><g clip-path="url(#c43010)"><rect x="430" y="10" width="400" height="135" fill="#0d1117"/>
+<circle class="p" cx="790" cy="30" r="60" fill="#7B2FF7" filter="url(#b)"/><circle cx="460" cy="145" r="60" fill="#ff4ecd" opacity=".7" filter="url(#b)"/></g>
+<rect x="430" y="10" width="400" height="135" rx="18" fill="url(#g)" stroke="#fff" stroke-opacity=".25"/>
+<text x="454" y="58" font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size="22" font-weight="700" fill="#fff">💻 Builder</text><text x='454' y='98' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='15' fill='#c9d1d9'>Turning ideas into software</text><text x='454' y='121' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='15' fill='#c9d1d9'>and trying new tech.</text></g><clipPath id="c10165"><rect x="10" y="165" width="400" height="135" rx="18"/></clipPath>
+<g class="f" style="animation-delay:1.2s"><g clip-path="url(#c10165)"><rect x="10" y="165" width="400" height="135" fill="#0d1117"/>
+<circle class="p" cx="370" cy="185" r="60" fill="#ffb347" filter="url(#b)"/><circle cx="40" cy="300" r="60" fill="#ff4ecd" opacity=".7" filter="url(#b)"/></g>
+<rect x="10" y="165" width="400" height="135" rx="18" fill="url(#g)" stroke="#fff" stroke-opacity=".25"/>
+<text x="34" y="213" font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size="22" font-weight="700" fill="#fff">🧠 Problem Solver</text><text x='34' y='253' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='15' fill='#c9d1d9'>Sharpening logic with</text><text x='34' y='276' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='15' fill='#c9d1d9'>Data Structures &amp; Algorithms.</text></g><clipPath id="c430165"><rect x="430" y="165" width="400" height="135" rx="18"/></clipPath>
+<g class="f" style="animation-delay:1.7999999999999998s"><g clip-path="url(#c430165)"><rect x="430" y="165" width="400" height="135" fill="#0d1117"/>
+<circle class="p" cx="790" cy="185" r="60" fill="#3fb950" filter="url(#b)"/><circle cx="460" cy="300" r="60" fill="#00F7FF" opacity=".7" filter="url(#b)"/></g>
+<rect x="430" y="165" width="400" height="135" rx="18" fill="url(#g)" stroke="#fff" stroke-opacity=".25"/>
+<text x="454" y="213" font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size="22" font-weight="700" fill="#fff">🎯 Level: Rising</text><text x='454' y='253' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='15' fill='#c9d1d9'>Learning, improving and</text><text x='454' y='276' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='15' fill='#c9d1d9'>growing every single day.</text></g></svg>
